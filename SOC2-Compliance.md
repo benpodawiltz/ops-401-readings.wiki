@@ -64,8 +64,8 @@
 
 ### Four Reasons to Pursue Compliance
 1. It Improves Security 
-    * mitigate potential attacks
-    * formulate a framework for controls
+    * Mitigate potential attacks
+    * Formulate a framework for controls
 2. It Bolsters the Company Culture
     * Multi-factor authentication may be annoyance to employees but harden security
     * Executed early can scale well
@@ -73,10 +73,10 @@
     * Meet legal and compliance challenges
     * Prepare for fininacial changes
 4. It Helps with Risk Management
-    * acknowledging and mitigating risks
+    * Acknowledging and mitigating risks
 
 ## When to Consider SOC 2 Compliance
-1. Sooner is better. More work if executed later on when a role is devised for this purpose
+1. Sooner is better. More work is necessary if executed later on when a role is devised for this purpose.
 2. Starting early embeds security and compiance into your company culture and processes from the start
 3. SOC 2 Pyramid
     * Top - PROOF - suppoorting documentation
@@ -118,7 +118,7 @@
 8. CC8 - Change Management
 9. CC9 - Risk Mitigation
 
-**All Common Citeria require Framework, a goal, activites and deliverables, key documents, and recommended software to achieve the goal**
+**All Common Citeria require framework, a goal, activites and deliverables, key documents, and recommended software to achieve the goal**
 
 Source: https://www.blissfully.com/guides/soc-2-compliance/
 
