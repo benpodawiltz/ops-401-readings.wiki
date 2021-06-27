@@ -1,6 +1,6 @@
 # Ultimate Guide to SOC2 Compliance
-> SOC 2 - common framework for any service provider that stores data in the cloud
-> SaaS vendors rely on SOC 2 compliance as many enterprises must follow security and compliance controls
+> SOC 2 -A common framework for any service provider that stores data in the cloud.
+> SaaS vendors rely on SOC 2 compliance as many enterprises must follow security and compliance controls.
 
 ## SOC 2 Overview
 1. A framework based on key attributes - security, availability, integrity, confidentiality, and privacy
