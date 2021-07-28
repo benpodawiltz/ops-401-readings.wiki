@@ -49,3 +49,50 @@
 
 Source: https://www.ssh.com/academy/pki#authenticating-users-and-computers---ssh
 
+
+PKI _ video: https://www.youtube.com/watch?v=3yuad7_bszE
+
+The key management lifecycle
+1. Key generation
+    - create  a key with the requested strength using proper cipher
+2. Certificate Generation
+    - Allocate a key to a user
+3. Distribution
+    - Make the key available to the user
+4. Storage
+    -Securely store and protect against unauthorized use
+5. Revocation
+    -Manage keys that have been compromised
+6. Expiration
+    -may have an "expiration"
+
+Digtial Certificate
+1. A public key certificate
+    _ binds a public key with a digital signature
+    _and other details about the keyholder
+2. A digital signature adds trust
+    _PKI uses Certificate Authority for additional trust
+    _Web of trust adds other users for additional trust
+3. Certificate creation can be built into the OS
+    _Part of Windows Domain services
+    _3rd party Linux options
+
+**Can add certificate extentions**
+
+Commercial certificate authorities
+1. Built into any browser
+2. Purchase your web site certificate
+3. Create a key pair, send the public key
+4. May provide different levels of trust
+
+PKI Trust Relationships
+1. Single CA
+2. Hierarchical 
+    * single CA to intermediate CA
+    *distributes the certification load
+Key Revocation
+1. Certificate Revocation List (CRL)
+
+Revocation details to the browser
+1. OSCP (online certificate status protocol)
+2. Not all browsers/apps support OSCP
