@@ -36,3 +36,5 @@
 2. CDN service, Cloudflare CDN
 
 Source: https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/
+https://gist.github.com/brookr/5977550
+https://www.splunk.com/en_us/blog/industries/operationalize-ransomware-detections-quickly-and-easily-with-splunk.html
