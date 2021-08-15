@@ -34,3 +34,5 @@
 ## How to implement a reverse proxy?
 1. Can build your own but it is resource heavy
 2. CDN service, Cloudflare CDN
+
+Source: https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/
