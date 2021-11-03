@@ -45,3 +45,22 @@ __DATA is analyzed by security professionals to help configure WAF settings and 
 
 
 Source: https://wwww.impreva.com/learn/application-security/penetration-testing/
+
+
+# Video: Watching hackers break into the US power grid
+1. Electric company hired red hat team to test security grid for 50,000 customers
+2. Social engineering, application pentesting, military background, network pentesting
+3. Pentesting steps
+    * Reconnaissance
+    * Social engineering - dressed as electrician to collect information as a visitor
+    * Break in attempt after social engineering attempt failed
+    * Used a plug bot - physical device for persistent connection to office servers
+    * deployed a drone with sensor for power substation reconnaissance
+    * exploited limited camera angles and covered thier infrared body heat
+    * set up device to gain access to internal network
+    * RFID reader to clone access cards during social engineered student tour
+    * setup listeners using usb devices for remote access and command and control
+
+__Red Team was hired to find vulnerabilities for the power company__
+
+**darknet diaries has several far better, and more professional, examples of security penetration testing including physical security**
