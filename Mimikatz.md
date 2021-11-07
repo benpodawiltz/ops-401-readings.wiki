@@ -5,7 +5,7 @@
 3. Attackers use mimikatz for credential harvesting and escalating privileges 
 4. Pentesters use mimikatz to detect and exploit vulnerabilities in networks to be fixed
 
-## What can Mimikatz do/
+## What can Mimikatz do?
 1. Pass-the-hash
     * Windows USED to stored password data in an NTLM hash
     * Mimikatz used to pass the hash string to the target computer to login
